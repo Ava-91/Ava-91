@@ -2,7 +2,7 @@
   <img src="./assets/banner2.gif" width="100%" alt="Ava profile banner" />
 </p>
 
-<h1 align="center">Hey, I'm Ava</h1>
+<h1 align="center">Hey, I'm Ava.</h1>
 
 <p align="center">
   <strong>I build things, break things, fix them, and ship the result.</strong>
@@ -16,149 +16,95 @@
 
 ---
 
-## 👋 About me
+## About
 
-I'm a developer who likes turning random ideas into **actual software**.
+I'm a developer who likes turning ideas into software that's useful, thoughtfully built, and genuinely enjoyable to use.
 
-I mostly work with **TypeScript, React, Next.js, and Python**, while also experimenting with desktop apps, audio, automation, CLI tools, themes, and the occasional idea that probably did not need its own repository.
+Most of my work is in **TypeScript, React, Next.js, and Python**. Lately, I've been exploring desktop applications, media tools, browser extensions, and local-first software.
 
-I learn by building:
+My usual process:
 
 > **Idea → prototype → break it → fix it → ship it**
 
-I'm especially interested in the space between **good engineering and a good experience** — software that works well and is enjoyable to use.
+I'm more interested in understanding how to build complete, reliable software than collecting technologies for the sake of it.
 
-## 🚀 Selected projects
+## Featured projects
 
-These are the projects I actually want people to see first — not every experiment I've ever pushed to GitHub.
+These six projects represent the work I want to put front and center: different problem spaces, real engineering decisions, and a mix of web, desktop, and local-first software.
 
-### 🎨 [VibeSorter](https://github.com/Ava-91/VibeSorter)
-A local-first image organizer that sorts photos by **visual aesthetics, colors, moods, and vibes**, with image analysis and a local database.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/VibeSorter">VibeSorter</a></h3>
+      <p>A local-first image organizer that analyzes visual attributes and overlapping aesthetic categories, with reusable SQLite indexing and CLI, browser, and desktop interfaces.</p>
+      <sub>Python · SQLite · Image analysis · Tauri · Rust</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/harmelune">Harmelune</a></h3>
+      <p>A music-library reconciliation tool that compares two collections, explains matches and conflicts, and puts dry runs, backups, and review before file changes.</p>
+      <sub>Python · Metadata · File synchronization · Windows</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/reposhot">RepoShot</a></h3>
+      <p>A web app for turning public GitHub repositories into customizable, shareable PNG cards, with themes, layouts, and reusable preset URLs.</p>
+      <p><a href="https://reposhot.vercel.app/">Live demo ↗</a></p>
+      <sub>Next.js · React · TypeScript · Tailwind CSS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/sonashelf">SonaShelf</a></h3>
+      <p>A privacy-first browser extension for organizing music metadata and working with local or appropriately licensed audio. Processing stays on-device.</p>
+      <sub>JavaScript · Browser APIs · IndexedDB · Audio</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/sortlume">Sortlume</a></h3>
+      <p>A lightweight Windows file organizer that previews rule-based moves and requires explicit approval before changing files. Early development.</p>
+      <sub>Tauri 2 · Rust · React · TypeScript · SQLite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ava-91/frameglint">Frameglint</a></h3>
+      <p>A local desktop tool for trimming video clips and converting them into optimized GIFs through the user's existing FFmpeg installation.</p>
+      <sub>Rust · egui · FFmpeg · Windows</sub>
+    </td>
+  </tr>
+</table>
 
-**Python · Pillow · SQLite · Image Analysis**
+## Tech
 
-### 📸 [RepoShot](https://github.com/Ava-91/reposhot)
-A tool for generating **customizable GitHub repository preview cards** with multiple themes and layouts.
+| Area | Technologies |
+| --- | --- |
+| Frontend | TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| Backend & scripting | Python, Node.js, PHP |
+| Desktop & systems | Rust, Tauri, SQLite |
+| Tools | Git, GitHub Actions, VS Code, Vercel |
 
-**Next.js · React · TypeScript · Tailwind CSS**
+## GitHub activity
 
-→ [Live demo](https://reposhot.vercel.app/)
+Public contribution activity for the current calendar year. This section is refreshed automatically every Monday and can also be updated manually from the **Actions** tab.
 
-### 🎙️ [Ovrino](https://github.com/Ava-91/ovrino)
-A voice-focused **text-to-speech mobile app** built with React Native and Expo.
+<!-- PROFILE_STATS:START -->
+_Activity stats are populated automatically by GitHub Actions._
+<!-- PROFILE_STATS:END -->
 
-**TypeScript · React Native · Expo · TTS**
+## What I'm working on
 
-### 🎵 [Luna](https://github.com/Ava-91/luna)
-A desktop music library manager for **cleaning, organizing, and fixing local music collections**.
+- Writing tests that catch real regressions.
+- Making desktop software feel as considered as web applications.
+- Improving architecture, accessibility, and performance.
+- Building tools that are useful without requiring an account or a cloud service.
 
-**Python · Desktop · Music Libraries · File Operations**
+## A little more
 
-### 🌙 [Harmelune](https://github.com/Ava-91/harmelune)
-A metadata-aware music library synchronization tool for Windows with **matching, backups, conflict review, and dry-run support**.
-
-**Python · Windows · Metadata · File Synchronization**
-
-### 🌿 [Verdea](https://github.com/Ava-91/verdea)
-A modern responsive plant shop built with **Next.js and TypeScript**, focused on frontend UI and interaction.
-
-**Next.js · TypeScript · React · UI**
-
-### 🌌 [Ava Night](https://github.com/Ava-91/ava-night)
-A dark VS Code theme designed around **readability, balanced contrast, and comfortable long coding sessions**.
-
-**VS Code · Theme Design · JSON**
-
-### 🎧 [MusicPlayer](https://github.com/Ava-91/MusicPlayer)
-A web music player built with **Next.js and Tailwind CSS**.
-
-**Next.js · React · Tailwind CSS**
-
-### 🧸 [Cozyfolio](https://github.com/Ava-91/cozyfolio)
-My personal portfolio and a playground for **web design, animation, and interaction**.
-
-→ [Visit the site](https://cozyfolio.vercel.app/)
-
-### 🧪 [Musivex](https://github.com/Ava-91/Musivex) · archived
-An earlier experiment in **music metadata enrichment and transformation-aware song recognition**.
-
-**Python · Music Metadata · Audio**
-
-## 🛠️ Stack
-
-**Frontend**  
-\`TypeScript\` · \`React\` · \`Next.js\` · \`Tailwind CSS\` · \`HTML\` · \`CSS\`
-
-**Backend & scripting**  
-\`Python\` · \`Node.js\` · \`PHP\`
-
-**Tools**  
-\`Git\` · \`GitHub\` · \`VS Code\` · \`Vercel\`
-
-**Currently exploring**  
-\`Testing\` · \`CI/CD\` · \`Desktop development\` · \`APIs\` · \`Performance\` · \`Architecture\`
-
-## 📊 August 2026
-
-I apparently had a productive month:
-
-- **590 commits**
-- **16 repositories**
-- **146 issues opened**
-- **7 repositories created**
-- **120 commits in one day**
-
-Yes, most of those projects are actual projects. 😭
-
-> \`git status\`  
-> **still working**
-
-## 🌱 What I'm learning
-
-I'm less interested in collecting technologies and more interested in getting better at **building complete software**.
-
-Right now:
-
-- Writing better tests
-- Designing cleaner architectures
-- Building better CLI and developer tools
-- Improving accessibility and UX
-- Making projects faster and more reliable
-- Taking projects from **“it works”** to **“this is actually finished”**
-
-## 💭 How I work
-
-> **Build it. Break it. Figure out why. Make it better.**
-
-I learn best by building, finding what I did wrong, fixing it, and gradually turning a rough idea into something useful.
-
-<details>
-<summary>💀 Project graveyard</summary>
-
-Not every idea survives.
-
-Some projects become useful tools.  
-Some become experiments.  
-Some work once and are never touched again.
-
-They all count as part of the process.
-
-</details>
-
-## 🐍 Contribution snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ava-91/Ava-91/gh-pages/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
-</p>
+I learn by building, testing assumptions, finding the weak spots, and improving them. Some experiments become products; others teach me what not to build next time.
 
 ---
 
-### 🚀 Explore my work
-
-[![VibeSorter](https://img.shields.io/badge/🎨_VibeSorter-Visual_image_organization-111827?style=for-the-badge)](https://github.com/Ava-91/VibeSorter)
-[![RepoShot](https://img.shields.io/badge/📸_RepoShot-GitHub_preview_generator-111827?style=for-the-badge)](https://github.com/Ava-91/reposhot)
-[![Ovrino](https://img.shields.io/badge/🔊_Ovrino-Voice_%26_audio-111827?style=for-the-badge)](https://github.com/Ava-91/ovrino)
-[![Music Sync](https://img.shields.io/badge/🎵_music--sync-Music_libraries-111827?style=for-the-badge)](https://github.com/Ava-91/music-sync)
+<p align="center">
+  <a href="https://github.com/Ava-91?tab=repositories">Explore all my repositories ↗</a>
+</p>
 
 <p align="center">
   <sub>Built with curiosity, too many tabs, and probably one more UI tweak.</sub>
