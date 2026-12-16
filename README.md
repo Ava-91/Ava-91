@@ -93,7 +93,7 @@ Not every experiment makes the front page. These six are the ones I want you to 
       <h3>🎞️ <a href="https://github.com/Ava-91/frameglint">Frameglint</a></h3>
       <p>A desktop experiment for turning video clips into GIFs with a lightweight Rust interface and the user's existing FFmpeg installation.</p>
       <p>
-        <a href="https://github.com/Ava-91/frameglint"><img src="https://img.shields.io/badge/EXPLORE- c2410c?style=for-the-badge" alt="Explore Frameglint" /></a>
+        <a href="https://github.com/Ava-91/frameglint"><img src="https://img.shields.io/badge/EXPLORE-c2410c?style=for-the-badge" alt="Explore Frameglint" /></a>
         <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
         <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
       </p>
