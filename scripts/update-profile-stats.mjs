@@ -35,7 +35,7 @@ if (!response.ok) {
 
 const payload = await response.json();
 if (payload.errors?.length) {
-  throw new Error(payload.errors.map((error) => error.message).join("\\n"));
+  throw new Error(payload.errors.map((error) => error.message).join("\n"));
 }
 
 const activity = payload.data?.user?.contributionsCollection;
@@ -52,7 +52,7 @@ const section = [
   `| ${number(activity.totalCommitContributions)} | ${number(activity.totalPullRequestContributions)} | ${number(activity.totalIssueContributions)} | ${number(activity.totalRepositoriesWithContributedCommits)} |`,
   "",
   `<sub>Updated ${generatedAt} · Source: GitHub's public contribution data.</sub>`,
-].join("\\n");
+].join("\n");
 
 const readmePath = new URL("../README.md", import.meta.url);
 const { readFile, writeFile } = await import("node:fs/promises");
@@ -68,11 +68,11 @@ if (startIndex === -1 || endIndex === -1 || endIndex <= startIndex) {
 
 const before = readme.slice(0, startIndex + start.length);
 const after = readme.slice(endIndex);
-const updated = `${before}\\n${section}\\n${after}`;
+const updated = `${before}\n${section}\n${after}`;
 
 if (updated !== readme) {
   await writeFile(readmePath, updated, "utf8");
-  process.stdout.write(`Updated public GitHub activity for ${year}.\\n`);
+  process.stdout.write(`Updated public GitHub activity for ${year}.\n`);
 } else {
-  process.stdout.write("Profile activity is already up to date.\\n");
+  process.stdout.write("Profile activity is already up to date.\n");
 }
