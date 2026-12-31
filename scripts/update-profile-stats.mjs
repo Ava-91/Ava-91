@@ -9,7 +9,7 @@ const to = `${year}-12-31T23:59:59Z`;
 const query = `
   query ProfileActivity($login: String!, $from: DateTime!, $to: DateTime!) {
     user(login: $login) {
-      contributionsCollection(from: $from, to: $to, includePrivate: false) {
+      contributionsCollection(from: $from, to: $to) {
         totalCommitContributions
         totalIssueContributions
         totalPullRequestContributions
